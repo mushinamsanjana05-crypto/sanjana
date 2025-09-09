@@ -1,0 +1,93 @@
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f9f9f9;
+    columns: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px 20px 0px 0px;
+    background: #111;
+    color: #fff;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #f25011;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.2rem;
+
+
+}
+
+.nav-links a {
+    text-decoration: none;
+    padding: 4rem 0, 8rem;
+    columns: #fff;
+    border-radius: 4px;
+}
+
+.nav-links a:hover {
+    background: #e19c07;
+    color: #111;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 0.5rem;
+}
+
+.search-bar {
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: none;
+
+}
+
+.btn {
+    background: #35d31d;
+    padding: 6px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: 0.3s;
+
+}
+
+.btn :hover {
+    background: #e25b2e;
+}
+
+.banner {
+    height: 70hv;
+    background: url();
+}
+
+footer {
+    background: #111;
+    border-radius: 0px 0px 20px 20px;
+    padding: 20px 50px;
+    color: #fdfdfd;
+    ;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
