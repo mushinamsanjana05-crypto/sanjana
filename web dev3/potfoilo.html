@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>potfoilo</title>
+    <link rel="stylesheet" herf="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="test.css">
+    <style>
+        body {
+            background-image: url('nature.jpg');
+            backdrop-filter: (0px);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: 20px;
+
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        div {
+            background: url('download.webp');
+            background-size: cover;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: larger;
+            padding: 10px;
+            text-shadow: 0px 0px 10px rgb(209, 224, 229);
+        }
+
+        button:hover {
+            background-color: rgb(4, 4, 143);
+            color: #0f990a;
+        }
+
+        h3:hover {
+            background-color: rgb(9, 189, 27);
+            padding: 10px;
+            text-shadow: 0px 0px 10px rgb(230, 17, 17),
+                0px 0px 20px rgb(255, 0, 238);
+            border-radius: 10px;
+        }
+
+        #divstyle:hover {
+            background-color: rgb(211, 8, 233);
+        }
+
+        h4:hover {
+            background-color: aqua;
+            text-shadow: 0px 0px 10px cornflowerblue,
+                0px 0px 20px rgb(42, 136, 165) 0px 0px 30px rgb(42, 136, 165);
+            border-radius: 10px;
+            box-shadow: #78990a;
+        }
+
+        legend {
+            background-color: #1e2be6;
+            text-shadow: 1px 1px 0px rgb(219, 10, 10),
+                2px 2px 0px rgb(237, 24, 24),
+                2px 2px 0px rgb(199, 11, 23);
+            border-radius: 10px;
+        }
+
+        div nav a:hover {
+            background-color: crimson;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        div {
+            width: 50%;
+            padding: 40px 40px;
+            position: relative;
+            box-shadow: 5px 5px 50px cornflowerblue;
+            width: fit-content;
+            border-radius: 30px 0px 30px 0px;
+            text-align: center;
+            font-size: 20px;
+            margin: 20px;
+            border: 0px solid rgb(17, 16, 16, 1);
+
+        }
+
+        #personal {
+            background:
+                url('clous.webp')no-repeat center center/cover;
+            background-attachment: fixed;
+            position: relative;
+            box-shadow: -5px 5px 50px cadetblue;
+            width: fit-content;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 20px;
+            background-attachment: fixed;
+            border: opx solid rgb(11, 11, 11);
+        }
+
+        section {
+            background: linear-gradient(45deg, blue, white, green, violet, skyblue);
+            padding: 30px;
+            margin: 20px;
+            border-radius: 10px;
+            animation: move 5s ease infinite;
+            background-size: 200% 200%;
+            font-size: 20px;
+
+            font-size: 20px;
+
+        }
+
+        @keyframes move {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .sliding-container {
+            background-color: aliceblue;
+            width: 100%;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0px 10px 0px 10px;
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="div-container">
+        <b>
+            <!--navigation bar-->
+        </b>
+        <div style="background-color:rgb(209, 224, 229); padding: 10px;">
+            <nav>
+                <i class="fa-brands fa-youtube"></i>
+                <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+                    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+                    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+                <img src="icons/whatsapp.png" />
+                <a href="#HOME">HOME</a>
+                <a href="#ABOUT">ABOUT</a>
+                <a href="#ACADEMICS">ACADEMICS</a>
+                <a href="#PAY">PAY</a>
+            </nav id="first div">
+        </div>
+        <fieldset id="personal">
+            <abbr title="malla reddy college">mrc</abbr>
+            <legend> <mark>MALLA REDDY ENGINEERING COLLEGE</mark></legend>
+            <form>
+                <h4>login details</h4>
+                <h3>login your details</h3>
+                <label>enter your login id </label><br>
+                <input type="text" placeholder="login id" /><br>
+                <label>enter password</label><br>
+                <input type="password" placeholder="password" /><br>
+                <label>seclect gender</label><br>
+                <input type="radio" id="male" name="gender" value="male" />
+                <label for="male">male</label><br>
+                <input type="radio" id="female" name="gender" value="female" />
+                <label for="female">female</label><br>
+
+                <label><input type="checkbox" checked />save login info</label><br>
+
+                <p>dont have a account..? <a href="register.html">register</a></p>
+            </form>
+
+        </fieldset>
+        <div style="background-color: rgb(255, 0, 238); padding: 10px;"></div><br><br>
+        <section>
+
+            <div id="HOME" style="background-color: rgb(209, 224, 229); padding: 10px;">
+                <h4>HOME</h4>
+                <p>this is a paragraph tag inside div tag is seperated</p>
+            </div><br><br>
+
+            <div id="ABOUT" style="background-color: rgb(209, 224, 229); padding: 10px;">
+                <h4>ABOUT</h4>
+                <p>this is a paragraph tag inside div tag is seperated</p>
+            </div><br><br>
+
+            <div id="ACADEMICS" style="background-color: rgb(223, 217, 217); padding: 10px;">
+                <h4>ACADEMICS</h4>
+                <p>this is a paragraph tag inside div tag is seperated</p>
+            </div><br><br>
+
+            <div id="PAY" style="background-color: rgb(209, 224, 229); padding: 10px;">
+                <h4>PAY</h4>
+                <p>this is a paragraph tag inside div tag is seperated</p>
+            </div><br><br>
+            <label><input type="checkbox" />accept terms and conditions</label><br><br>
+            <button>sumbit</button>
+            <div>
+                <div class="sliding-container">
+                    <marque>
+                        <img src="mr.webp" alt />
+                        <img src="logo.webp" alt />
+                    </marque>
+
+                </div>
+        </section>
+
+        </legend>
+
+
+</body>
+
+</html>
